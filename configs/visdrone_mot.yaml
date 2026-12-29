@@ -1,0 +1,14 @@
+# Cau hinh bo du lieu VisDrone2019-MOT (5 lop MOT tieu chuan theo UAVMOT/DroneMOT/MM-Tracker)
+# Chay scripts/01_prepare_visdrone.py de sinh thu muc data/processed/yolo_5cls
+
+path: ../data/processed/yolo_5cls
+train: images/train
+val: images/val
+test: images/test-dev
+
+names:
+  0: pedestrian
+  1: car
+  2: van
+  3: truck
+  4: bus
